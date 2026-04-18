@@ -1,0 +1,89 @@
+.page { display: flex; flex-direction: column; gap: 1.5rem; }
+.header { display: flex; align-items: flex-start; justify-content: space-between; }
+.title { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.02em; }
+.subtitle { font-size: 12px; font-family: var(--mono); color: var(--text3); margin-top: 2px; }
+.sectionTitle { font-size: 13px; font-family: var(--mono); color: var(--text3); margin-bottom: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.loading { font-size: 13px; color: var(--text2); font-family: var(--mono); }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.statCard {
+  background: var(--bg2);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.statLabel { font-size: 10px; font-family: var(--mono); color: var(--text2); text-transform: uppercase; letter-spacing: 0.06em; }
+.statValue { font-size: 26px; font-weight: 700; color: var(--text); letter-spacing: -0.03em; }
+.statSub { font-size: 11px; color: var(--text3); font-family: var(--mono); }
+
+.modulesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.moduleCard {
+  background: var(--bg2);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.15s, transform 0.1s;
+}
+.moduleCard:hover { border-color: var(--border2); transform: translateY(-1px); }
+
+.moduleHeader { display: flex; align-items: center; justify-content: space-between; }
+.moduleSlug { font-size: 10px; font-family: var(--mono); color: var(--text3); }
+.statusBadge {
+  font-size: 9px;
+  font-family: var(--mono);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+.completed  { background: rgba(0,201,110,0.12); color: #00c96e; border-color: rgba(0,201,110,0.25); }
+.in-progress { background: rgba(245,158,11,0.12); color: var(--amber); border-color: rgba(245,158,11,0.25); }
+.available  { background: rgba(59,130,246,0.12); color: var(--blue); border-color: rgba(59,130,246,0.25); }
+
+.moduleName { font-size: 14px; font-weight: 600; color: var(--text); }
+.moduleDesc { font-size: 12px; color: var(--text2); line-height: 1.5; }
+.moduleFooter { display: flex; align-items: center; justify-content: space-between; }
+.difficulty { font-size: 10px; font-family: var(--mono); color: var(--text3); }
+.xpReward { font-size: 10px; font-family: var(--mono); color: var(--accent); }
+
+.progressBar {
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+  transition: width 0.6s ease;
+}
+
+.moduleActions { display: flex; gap: 8px; margin-top: 0.25rem; }
+.btnQuiz, .btnLab {
+  flex: 1;
+  padding: 6px;
+  border-radius: var(--radius);
+  font-size: 11px;
+  font-family: var(--mono);
+  font-weight: 600;
+  border: 0.5px solid;
+  transition: opacity 0.12s;
+}
+.btnQuiz { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+.btnLab  { background: var(--bg3); border-color: var(--border2); color: var(--text2); }
+.btnQuiz:hover, .btnLab:hover { opacity: 0.8; }
