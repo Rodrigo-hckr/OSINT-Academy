@@ -1,7 +1,6 @@
 from fastapi import Response, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
-from datetime import datetime
 
 from models.models import User
 from services.security import (

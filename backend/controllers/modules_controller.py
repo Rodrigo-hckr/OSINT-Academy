@@ -10,7 +10,7 @@ ROLE_RANK = {Role.guest: 0, Role.student: 1, Role.admin: 2}
 async def list_modules(user: User, db: AsyncSession) -> list[Module]:
     result = await db.execute(
         select(Module)
-        .where(Module.is_published == True)
+        .where(Module.is_published)
         .order_by(Module.order)
     )
     modules = result.scalars().all()

@@ -7,7 +7,7 @@ from models.models import (
     Question, QuizAttempt, AttemptAnswer,
     UserProgress, User, Module
 )
-from schemas.schemas import AttemptSubmit, AttemptOut
+from schemas.schemas import AttemptSubmit
 
 
 async def get_questions(module_id: str, db: AsyncSession) -> list[Question]:

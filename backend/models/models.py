@@ -3,7 +3,6 @@ from sqlalchemy import (
     Column, String, Integer, Boolean, DateTime,
     ForeignKey, Float, Enum, Text
 )
-from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import DeclarativeBase, relationship
 import uuid
 import enum

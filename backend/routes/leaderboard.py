@@ -19,7 +19,7 @@ async def get_leaderboard(
 ):
     # Total de usuarios activos
     count_result = await db.execute(
-        select(func.count()).where(User.is_active == True)
+        select(func.count()).where(User.is_active)
     )
     total = count_result.scalar_one()
 
@@ -27,7 +27,7 @@ async def get_leaderboard(
     offset = (page - 1) * size
     result = await db.execute(
         select(User)
-        .where(User.is_active == True)
+        .where(User.is_active)
         .order_by(User.xp.desc())
         .offset(offset)
         .limit(size)
